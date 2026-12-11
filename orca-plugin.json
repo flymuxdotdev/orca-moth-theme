@@ -1,0 +1,320 @@
+{
+  "manifestVersion": 2,
+  "id": "moth-theme",
+  "name": "Moth",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Moth: 10 dark color families (standard and HC), each with a matching terminal palette and filled or outlined file & folder icons.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "moth-celadon",
+        "title": "Celadon",
+        "path": "themes/moth-celadon.json"
+      },
+      {
+        "id": "moth-celadon-hc",
+        "title": "Celadon HC",
+        "path": "themes/moth-celadon-hc.json"
+      },
+      {
+        "id": "moth-graphite",
+        "title": "Graphite",
+        "path": "themes/moth-graphite.json"
+      },
+      {
+        "id": "moth-graphite-hc",
+        "title": "Graphite HC",
+        "path": "themes/moth-graphite-hc.json"
+      },
+      {
+        "id": "moth-iolite",
+        "title": "Iolite",
+        "path": "themes/moth-iolite.json"
+      },
+      {
+        "id": "moth-iolite-hc",
+        "title": "Iolite HC",
+        "path": "themes/moth-iolite-hc.json"
+      },
+      {
+        "id": "moth-lapis",
+        "title": "Lapis",
+        "path": "themes/moth-lapis.json"
+      },
+      {
+        "id": "moth-lapis-hc",
+        "title": "Lapis HC",
+        "path": "themes/moth-lapis-hc.json"
+      },
+      {
+        "id": "moth-nephrite",
+        "title": "Nephrite",
+        "path": "themes/moth-nephrite.json"
+      },
+      {
+        "id": "moth-nephrite-hc",
+        "title": "Nephrite HC",
+        "path": "themes/moth-nephrite-hc.json"
+      },
+      {
+        "id": "moth-jet",
+        "title": "Jet",
+        "path": "themes/moth-jet.json"
+      },
+      {
+        "id": "moth-jet-hc",
+        "title": "Jet HC",
+        "path": "themes/moth-jet-hc.json"
+      },
+      {
+        "id": "moth-basalt",
+        "title": "Basalt",
+        "path": "themes/moth-basalt.json"
+      },
+      {
+        "id": "moth-basalt-hc",
+        "title": "Basalt HC",
+        "path": "themes/moth-basalt-hc.json"
+      },
+      {
+        "id": "moth-sapphire",
+        "title": "Sapphire",
+        "path": "themes/moth-sapphire.json"
+      },
+      {
+        "id": "moth-sapphire-hc",
+        "title": "Sapphire HC",
+        "path": "themes/moth-sapphire-hc.json"
+      },
+      {
+        "id": "moth-ochre",
+        "title": "Ochre",
+        "path": "themes/moth-ochre.json"
+      },
+      {
+        "id": "moth-ochre-hc",
+        "title": "Ochre HC",
+        "path": "themes/moth-ochre-hc.json"
+      },
+      {
+        "id": "moth-sienna",
+        "title": "Sienna",
+        "path": "themes/moth-sienna.json"
+      },
+      {
+        "id": "moth-sienna-hc",
+        "title": "Sienna HC",
+        "path": "themes/moth-sienna-hc.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "moth-celadon",
+        "title": "Moth Celadon",
+        "path": "terminal/moth-celadon.json"
+      },
+      {
+        "id": "moth-celadon-hc",
+        "title": "Moth Celadon HC",
+        "path": "terminal/moth-celadon-hc.json"
+      },
+      {
+        "id": "moth-graphite",
+        "title": "Moth Graphite",
+        "path": "terminal/moth-graphite.json"
+      },
+      {
+        "id": "moth-graphite-hc",
+        "title": "Moth Graphite HC",
+        "path": "terminal/moth-graphite-hc.json"
+      },
+      {
+        "id": "moth-iolite",
+        "title": "Moth Iolite",
+        "path": "terminal/moth-iolite.json"
+      },
+      {
+        "id": "moth-iolite-hc",
+        "title": "Moth Iolite HC",
+        "path": "terminal/moth-iolite-hc.json"
+      },
+      {
+        "id": "moth-lapis",
+        "title": "Moth Lapis",
+        "path": "terminal/moth-lapis.json"
+      },
+      {
+        "id": "moth-lapis-hc",
+        "title": "Moth Lapis HC",
+        "path": "terminal/moth-lapis-hc.json"
+      },
+      {
+        "id": "moth-nephrite",
+        "title": "Moth Nephrite",
+        "path": "terminal/moth-nephrite.json"
+      },
+      {
+        "id": "moth-nephrite-hc",
+        "title": "Moth Nephrite HC",
+        "path": "terminal/moth-nephrite-hc.json"
+      },
+      {
+        "id": "moth-jet",
+        "title": "Moth Jet",
+        "path": "terminal/moth-jet.json"
+      },
+      {
+        "id": "moth-jet-hc",
+        "title": "Moth Jet HC",
+        "path": "terminal/moth-jet-hc.json"
+      },
+      {
+        "id": "moth-basalt",
+        "title": "Moth Basalt",
+        "path": "terminal/moth-basalt.json"
+      },
+      {
+        "id": "moth-basalt-hc",
+        "title": "Moth Basalt HC",
+        "path": "terminal/moth-basalt-hc.json"
+      },
+      {
+        "id": "moth-sapphire",
+        "title": "Moth Sapphire",
+        "path": "terminal/moth-sapphire.json"
+      },
+      {
+        "id": "moth-sapphire-hc",
+        "title": "Moth Sapphire HC",
+        "path": "terminal/moth-sapphire-hc.json"
+      },
+      {
+        "id": "moth-ochre",
+        "title": "Moth Ochre",
+        "path": "terminal/moth-ochre.json"
+      },
+      {
+        "id": "moth-ochre-hc",
+        "title": "Moth Ochre HC",
+        "path": "terminal/moth-ochre-hc.json"
+      },
+      {
+        "id": "moth-sienna",
+        "title": "Moth Sienna",
+        "path": "terminal/moth-sienna.json"
+      },
+      {
+        "id": "moth-sienna-hc",
+        "title": "Moth Sienna HC",
+        "path": "terminal/moth-sienna-hc.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "moth-icons-celadon",
+        "title": "Moth Celadon",
+        "path": "icons/moth-icons-celadon.json"
+      },
+      {
+        "id": "moth-icons-graphite",
+        "title": "Moth Graphite",
+        "path": "icons/moth-icons-graphite.json"
+      },
+      {
+        "id": "moth-icons-iolite",
+        "title": "Moth Iolite",
+        "path": "icons/moth-icons-iolite.json"
+      },
+      {
+        "id": "moth-icons-lapis",
+        "title": "Moth Lapis",
+        "path": "icons/moth-icons-lapis.json"
+      },
+      {
+        "id": "moth-icons-nephrite",
+        "title": "Moth Nephrite",
+        "path": "icons/moth-icons-nephrite.json"
+      },
+      {
+        "id": "moth-icons-jet",
+        "title": "Moth Jet",
+        "path": "icons/moth-icons-jet.json"
+      },
+      {
+        "id": "moth-icons-basalt",
+        "title": "Moth Basalt",
+        "path": "icons/moth-icons-basalt.json"
+      },
+      {
+        "id": "moth-icons-sapphire",
+        "title": "Moth Sapphire",
+        "path": "icons/moth-icons-sapphire.json"
+      },
+      {
+        "id": "moth-icons-ochre",
+        "title": "Moth Ochre",
+        "path": "icons/moth-icons-ochre.json"
+      },
+      {
+        "id": "moth-icons-sienna",
+        "title": "Moth Sienna",
+        "path": "icons/moth-icons-sienna.json"
+      },
+      {
+        "id": "moth-icons-celadon-outline",
+        "title": "Moth Celadon Outline",
+        "path": "icons/moth-icons-celadon-outline.json"
+      },
+      {
+        "id": "moth-icons-graphite-outline",
+        "title": "Moth Graphite Outline",
+        "path": "icons/moth-icons-graphite-outline.json"
+      },
+      {
+        "id": "moth-icons-iolite-outline",
+        "title": "Moth Iolite Outline",
+        "path": "icons/moth-icons-iolite-outline.json"
+      },
+      {
+        "id": "moth-icons-lapis-outline",
+        "title": "Moth Lapis Outline",
+        "path": "icons/moth-icons-lapis-outline.json"
+      },
+      {
+        "id": "moth-icons-nephrite-outline",
+        "title": "Moth Nephrite Outline",
+        "path": "icons/moth-icons-nephrite-outline.json"
+      },
+      {
+        "id": "moth-icons-jet-outline",
+        "title": "Moth Jet Outline",
+        "path": "icons/moth-icons-jet-outline.json"
+      },
+      {
+        "id": "moth-icons-basalt-outline",
+        "title": "Moth Basalt Outline",
+        "path": "icons/moth-icons-basalt-outline.json"
+      },
+      {
+        "id": "moth-icons-sapphire-outline",
+        "title": "Moth Sapphire Outline",
+        "path": "icons/moth-icons-sapphire-outline.json"
+      },
+      {
+        "id": "moth-icons-ochre-outline",
+        "title": "Moth Ochre Outline",
+        "path": "icons/moth-icons-ochre-outline.json"
+      },
+      {
+        "id": "moth-icons-sienna-outline",
+        "title": "Moth Sienna Outline",
+        "path": "icons/moth-icons-sienna-outline.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
