@@ -6,13 +6,22 @@
 
 ## 安装
 
-把整个 `moth` 文件夹放到任意位置，然后：
+### 从发布包安装
+
+版本发布后，可以用以下方式安装：
+
+1. 打开 [GitHub Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases)，从所需版本的 **Assets** 下载 `moth.zip`。
+2. 解压后，在 Orca 的 **Settings → Plugins** 里选择包含 `orca-plugin.json` 的 `moth` 文件夹。也可以在终端安装：
 
 ```sh
 orca plugin install /path/to/moth
 ```
 
-或者在 Orca 的 **Settings → Plugins** 里从文件夹安装。主题类插件不需要审批。
+### 从源码安装
+
+克隆仓库后，在项目目录执行 `orca plugin install .`。如果仓库仍为私有，下载发布包和克隆源码都需要 GitHub 仓库访问权限。
+
+Moth 是纯数据插件，安装时无需审批。
 
 ## 使用
 
@@ -69,3 +78,9 @@ orca plugin install .       # 正式安装到本机
   换成偏暗的 Accent（靛 / 紫 / 蓝）时，记得确认 `--text-link`、`--ring` 在编辑区背景上仍 ≥ 4.5:1，必要时把这几个 token 单独调亮一点。
 - **关掉斜体**：`perl -0777 -pi -e 's/,\n[ \t]*"fontStyle": "italic"//g' themes/*.json`
 - **增删图标映射**：20 份 `icons/moth-icons-*.json` 的 `fileNames` / `fileExtensions` 两块是完全相同的，改好一份后把这两块复制到其余 19 份（它们只有文件夹路径不同）。单个 SVG ≤ 64 KB，每套映射 ≤ 512 条。
+
+## 发布新版本
+
+1. 确认 `orca-plugin.json` 和 `package.json` 的版本号一致。
+2. 执行 `npm run check`，全部通过后运行 `npm run pack`，生成 `dist/moth.zip`。
+3. 将版本对应的提交推送到 GitHub。在 [Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases) 为该提交创建对应标签（例如 `v1.0.0`），上传 `dist/moth.zip` 并附上更新说明。
