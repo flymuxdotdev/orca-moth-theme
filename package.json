@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Moth: 10 dark color families (standard and HC) for Orca, with matching terminal palettes and file/folder icons.",
+  "description": "Moth: 10 dark material color families (standard and High Contrast) for Orca, with matching terminal palettes and file/folder icons.",
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "validate": "orca plugin validate .",

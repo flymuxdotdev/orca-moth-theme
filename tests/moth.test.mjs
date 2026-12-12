@@ -8,16 +8,16 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FAMILIES = [
-  "celadon",
-  "graphite",
-  "iolite",
-  "lapis",
-  "nephrite",
-  "jet",
-  "basalt",
-  "sapphire",
-  "ochre",
-  "sienna",
+  "patina",
+  "pewter",
+  "indigo",
+  "ink",
+  "moss",
+  "pitch",
+  "iron",
+  "plum",
+  "peat",
+  "clay",
 ];
 const HEX_COLOR_RE = /^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
 const HEX6_RE = /^#[0-9a-fA-F]{6}$/;
@@ -96,7 +96,7 @@ test("manifest structure and file registration are complete", () => {
     assert.equal(pkg.version, manifest.version, "package.json version must match orca-plugin.json");
   }
 
-  const expectedThemeIds = FAMILIES.flatMap((f) => [`moth-${f}`, `moth-${f}-hc`]);
+  const expectedThemeIds = FAMILIES.flatMap((f) => [`moth-${f}`, `moth-${f}-high-contrast`]);
   const expectedIconIds = [
     ...FAMILIES.map((f) => `moth-icons-${f}`),
     ...FAMILIES.map((f) => `moth-icons-${f}-outline`),
@@ -378,9 +378,9 @@ test("README maintenance commands work accurately on a temporary copy", () => {
 
   const accentMatch = readme.match(/grep -rli '80cbc4'[^\n]+/);
   assert.ok(accentMatch, "Could not find Accent replacement command in README.md");
-  const accentCmd = accentMatch[0].replace("新色值", "ffaa00");
+  const accentCmd = accentMatch[0].replace("<new-hex>", "ffaa00");
 
-  const italicMatch = readme.match(/\*\*关掉斜体\*\*：`([^`]+)`/);
+  const italicMatch = readme.match(/\*\*Disable italics\*\*:\s*`([^`]+)`/);
   assert.ok(italicMatch, "Could not find disable-italic command in README.md");
   const italicCmd = italicMatch[1];
 

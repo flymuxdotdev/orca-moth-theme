@@ -1,86 +1,88 @@
 # Moth for Orca
 
-一套 Orca 暗色主题：10 个色系（每个含标准版和 HC 高对比版），每个色系都配有对应的**终端配色**和**文件 / 文件夹图标**（Filled 与 Outline 两种风格）。纯数据插件，不含任何代码。
+A dark theme collection for Orca featuring 10 material color families—each in standard and `High Contrast` variants—paired with matching **terminal palettes** and **file & folder icon themes** (Filled and Outline styles). Data-only plugin with no executable code.
 
-需要 Orca **1.4.246** 或更新版本。
+Requires Orca **1.4.246** or later.
 
-## 安装
+## Installation
 
-### 从发布包安装
+### From a Release
 
-版本发布后，可以用以下方式安装：
-
-1. 打开 [GitHub Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases)，从所需版本的 **Assets** 下载 `moth.zip`。
-2. 解压后，在 Orca 的 **Settings → Plugins** 里选择包含 `orca-plugin.json` 的 `moth` 文件夹。也可以在终端安装：
+1. Open [GitHub Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases) and download `moth.zip` from the **Assets** section of the release you want.
+2. Extract the archive and select the `moth` folder (containing `orca-plugin.json`) under **Settings → Plugins** in Orca, or install via the CLI:
 
 ```sh
 orca plugin install /path/to/moth
 ```
 
-### 从源码安装
+### From Source
 
-克隆仓库后，在项目目录执行 `orca plugin install .`。如果仓库仍为私有，下载发布包和克隆源码都需要 GitHub 仓库访问权限。
+Clone the repository and run `orca plugin install .` inside the project directory. If the repository is private, both downloading releases and cloning require GitHub repository access.
 
-Moth 是纯数据插件，安装时无需审批。
+Moth is a data-only plugin, so no capability approval is required during installation.
 
-## 使用
+## Usage
 
-**Settings → Appearance**
+Open **Settings → Appearance**:
 
-- **App 主题**：在 `Moth` 分组下选择色系，每个色系有标准版和 `HC` 版：
+- **App Theme**: Choose a family under the `Moth` group. Each family includes a standard variant and a `High Contrast` variant (with darker sidebars, tab bars, and code blocks for stronger visual hierarchy):
 
-| 色系 | 底色 | 色系 | 底色 |
-| --- | --- | --- | --- |
-| `Celadon` 青瓷 | 蓝绿板岩 | `Jet` 煤精 | 近黑 |
-| `Graphite` 石墨 | 中性灰 | `Basalt` 玄武岩 | 蓝黑 |
-| `Iolite` 堇青石 | 靛紫 | `Sapphire` 蓝宝石 | 紫黑 |
-| `Lapis` 青金石 | 深海军蓝 | `Ochre` 赭石 | 暖棕黑 |
-| `Nephrite` 软玉 | 绿黑 | `Sienna` 赭黄 | 红暖黑 |
+| Family | Base Tone | Background | Family | Base Tone | Background |
+| --- | --- | --- | --- | --- | --- |
+| `Patina` | Blue-green slate | `#263238` | `Pitch` | Near-black | `#0a0a0a` |
+| `Pewter` | Neutral gray | `#212121` | `Iron` | Cool blue-black | `#151719` |
+| `Indigo` | Muted indigo | `#232634` | `Plum` | Deep purple-black | `#130f15` |
+| `Ink` | Deep navy | `#0f111a` | `Peat` | Warm brown-black | `#131210` |
+| `Moss` | Dark forest green | `#111816` | `Clay` | Warm reddish-black | `#1b1818` |
 
-- **图标主题**：`Moth <色系>`（实心文件夹）或 `Moth <色系> Outline`（线框文件夹）。
-- **终端配色**：**Settings → 终端 → 深色主题**，选 `Moth <色系>`。
+- **Icon Theme**: Select `Moth <Family>` (filled folders) or `Moth <Family> Outline` (outlined folders).
+- **Terminal Theme**: Go to **Settings → Terminal → Dark Theme** and select `Moth <Family>` or `Moth <Family> High Contrast`.
 
-> 小提示：App 主题旁边的"使用主题配色"链接会把终端配色固定套用为插件里排在第一的 `Moth Celadon`（Orca 按"同插件的第一个终端主题"配对），想和当前色系一致的话，在终端设置里手动选一下对应的 `Moth <色系>` 即可。
+> Tip: Clicking the "Use theme colors" link next to the app theme always applies `Moth Patina` (Orca pairs with the first terminal theme declared by the plugin). To match your active color family, select the corresponding `Moth <Family>` manually in Terminal settings.
 
-## 目录结构
+## Project Structure
 
+```text
+orca-plugin.json   Plugin manifest
+themes/            20 app themes (UI + syntax highlighting), moth-<family>[-high-contrast].json
+terminal/          20 terminal ANSI palettes
+icons/             20 icon themes (moth-icons-<family>[-outline].json) + SVG assets
+tests/             Zero-dependency automated tests (contrast, icon mappings, manifest integrity, maintenance commands)
+scripts/           Zero-dependency packaging script (builds dist/moth.zip with plugin files only)
 ```
-orca-plugin.json   插件清单
-themes/            20 套 App 主题（界面 + 代码高亮），moth-<色系>[-hc].json
-terminal/          20 套终端 ANSI 调色板
-icons/             20 套图标主题（moth-icons-<色系>[-outline].json）+ SVG 图标
-tests/             零依赖自动化测试（对比度、图标映射、清单完整性、维护命令回归）
-scripts/           零依赖打包脚本（构建 dist/moth.zip 时仅包含插件本体）
-```
 
-仓库本身就是插件，没有构建步骤和第三方依赖（无需 `npm install`）。
+The repository itself is a ready-to-use plugin with no build step or third-party dependencies (no `npm install` required).
 
-## 维护
+## Maintenance
 
-直接改 JSON，用 Orca 的开发模式实时看效果，并用内置测试校验对比度与一致性：
+Edit the JSON files directly, preview changes live in Orca's development mode, and verify contrast and consistency with the built-in tests:
 
 ```sh
-orca plugin dev load .      # 监听文件变化并热重载；改完 Settings → Plugins → Development folders 里移除
-npm run check               # 依次运行 orca plugin validate . 和零依赖自动化测试
-npm test                    # 仅运行自动化测试（也可直接运行 orca plugin test .）
-npm run pack                # 打包插件本体到 dist/moth.zip（不含测试与脚本）
-orca plugin install .       # 正式安装到本机
+orca plugin dev load .      # Watch for file changes and hot-reload; remove in Settings → Plugins → Development folders when done
+npm run check               # Run `orca plugin validate .` followed by the zero-dependency test suite
+npm test                    # Run automated tests only (or run `orca plugin test .`)
+npm run pack                # Package plugin assets into dist/moth.zip (excludes tests and scripts)
+orca plugin install .       # Install locally
 ```
 
-**唯一要注意的是对比度**。Orca 渲染时会把不达标的 token 静默丢弃、回退成默认色（表现是"改的颜色没生效"），`orca plugin validate` 查不出来，但 `npm test` 会自动校验。三条线：正文 / 前景色对所在背景 ≥ **4.5:1**；Git 状态色、语法高亮色 ≥ **3:1**；焦点框（`--ring`、`--sidebar-ring` 等）对所在背景 ≥ **2:1**。
+**Watch out for contrast thresholds.** At render time, Orca silently drops any token that fails its contrast checks and falls back to the default color (making edits appear to have no effect). `orca plugin validate` does not check this, but `npm test` verifies it automatically:
 
-常见改动：
+- Body / foreground text on its surface: **≥ 4.5:1**
+- Git status decorations, diff colors, and syntax highlighting: **≥ 3:1**
+- Focus rings (`--ring`, `--sidebar-ring`, `--worktree-sidebar-ring`) on their surface: **≥ 2:1**
 
-- **换 Accent**：整个插件的 Accent 就是 `#80CBC4` 一个色值，出现在 20 个 `themes/*.json` 和 98 个展开文件夹 SVG 里，大小写不敏感地整体替换即可（限定 `icons/folders` 以免误改 `icons/files/` 里本身使用该色值的图标）：
+### Common Customizations
+
+- **Change the accent color**: The entire plugin uses a single accent color (`#80CBC4`) across all 20 `themes/*.json` files and 98 expanded folder SVGs. Replace it case-insensitively (scoped to `icons/folders` so file icons in `icons/files/` that also use this color remain untouched):
   ```sh
-  grep -rli '80cbc4' themes icons/folders | xargs sed -i '' 's/80cbc4/新色值/gI'
+  grep -rli '80cbc4' themes icons/folders | xargs sed -i '' 's/80cbc4/<new-hex>/gI'
   ```
-  换成偏暗的 Accent（靛 / 紫 / 蓝）时，记得确认 `--text-link`、`--ring` 在编辑区背景上仍 ≥ 4.5:1，必要时把这几个 token 单独调亮一点。
-- **关掉斜体**：`perl -0777 -pi -e 's/,\n[ \t]*"fontStyle": "italic"//g' themes/*.json`
-- **增删图标映射**：20 份 `icons/moth-icons-*.json` 的 `fileNames` / `fileExtensions` 两块是完全相同的，改好一份后把这两块复制到其余 19 份（它们只有文件夹路径不同）。单个 SVG ≤ 64 KB，每套映射 ≤ 512 条。
+  When switching to a darker accent (indigo, purple, or blue), make sure `--text-link` and `--ring` still pass their contrast thresholds on the editor background, and lighten those tokens individually if needed.
+- **Disable italics**: `perl -0777 -pi -e 's/,\n[ \t]*"fontStyle": "italic"//g' themes/*.json`
+- **Add or remove icon mappings**: The `fileNames` and `fileExtensions` blocks are identical across all 20 `icons/moth-icons-*.json` files (only folder paths differ). Edit one file and copy those two blocks to the other 19. Limits: ≤ 64 KB per SVG and ≤ 512 total mappings per icon theme.
 
-## 发布新版本
+## Releasing
 
-1. 确认 `orca-plugin.json` 和 `package.json` 的版本号一致。
-2. 执行 `npm run check`，全部通过后运行 `npm run pack`，生成 `dist/moth.zip`。
-3. 将版本对应的提交推送到 GitHub。在 [Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases) 为该提交创建对应标签（例如 `v1.0.0`），上传 `dist/moth.zip` 并附上更新说明。
+1. Ensure the `version` field matches in both `orca-plugin.json` and `package.json`.
+2. Run `npm run check`. Once all checks pass, run `npm run pack` to generate `dist/moth.zip`.
+3. Push the release commit to GitHub, create a matching tag (for example, `v1.0.0`) in [Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases), upload `dist/moth.zip`, and add release notes.
