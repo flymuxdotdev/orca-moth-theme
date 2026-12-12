@@ -1,10 +1,17 @@
 {
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
   "manifestVersion": 2,
   "id": "moth-theme",
   "name": "Moth",
   "version": "1.0.0",
   "execution": "data",
   "description": "Moth: 10 dark material color families (standard and High Contrast), each with a matching terminal palette and filled or outlined file & folder icons.",
+  "author": {
+    "name": "flymuxdotdev",
+    "url": "https://github.com/flymuxdotdev"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/flymuxdotdev/orca-moth-theme",
   "engines": {
     "orca": ">=1.4.246"
   },

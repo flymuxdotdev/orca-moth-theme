@@ -10,6 +10,7 @@ const OUT_ZIP = path.join(DIST_DIR, "moth.zip");
 
 const INCLUDE = [
   "orca-plugin.json",
+  "LICENSE",
   "README.md",
   "themes",
   "terminal",

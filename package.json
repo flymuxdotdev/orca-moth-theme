@@ -4,6 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Moth: 10 dark material color families (standard and High Contrast) for Orca, with matching terminal palettes and file/folder icons.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flymuxdotdev/orca-moth-theme.git"
+  },
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "validate": "orca plugin validate .",
