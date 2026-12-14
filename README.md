@@ -1,6 +1,6 @@
 # Moth for Orca
 
-A dark theme collection for Orca featuring 10 material color families—each in standard and `High Contrast` variants—paired with matching **terminal palettes** and **file & folder icon themes** (Filled and Outline styles). Data-only plugin with no executable code.
+A dark theme collection for Orca featuring 10 color families—each in standard and `High Contrast` variants—paired with matching **terminal palettes** and **file & folder icon themes** (Filled and Outline styles). Data-only plugin with no executable code.
 
 Requires Orca **1.4.246** or later.
 
@@ -29,16 +29,16 @@ Open **Settings → Appearance**:
 
 | Family | Base Tone | Background | Family | Base Tone | Background |
 | --- | --- | --- | --- | --- | --- |
-| `Patina` | Blue-green slate | `#263238` | `Pitch` | Near-black | `#0a0a0a` |
-| `Pewter` | Neutral gray | `#212121` | `Iron` | Cool blue-black | `#151719` |
-| `Indigo` | Muted indigo | `#232634` | `Plum` | Deep purple-black | `#130f15` |
-| `Ink` | Deep navy | `#0f111a` | `Peat` | Warm brown-black | `#131210` |
-| `Moss` | Dark forest green | `#111816` | `Clay` | Warm reddish-black | `#1b1818` |
+| `Teal` | Blue-green slate | `#263238` | `Carbon` | Near-black | `#0a0a0a` |
+| `Graphene` | Neutral gray | `#212121` | `Anthracite` | Cool blue-black | `#151719` |
+| `Palenight` | Muted indigo | `#232634` | `Montana` | Deep purple-black | `#130f15` |
+| `Ocean` | Deep navy | `#0f111a` | `Sand` | Warm brown-black | `#131210` |
+| `Deepforest` | Dark forest green | `#111816` | `Clay` | Warm reddish-black | `#1b1818` |
 
 - **Icon Theme**: Select `Moth <Family>` (filled folders) or `Moth <Family> Outline` (outlined folders).
 - **Terminal Theme**: Go to **Settings → Terminal → Dark Theme** and select `Moth <Family>` or `Moth <Family> High Contrast`.
 
-> Tip: Clicking the "Use theme colors" link next to the app theme always applies `Moth Patina` (Orca pairs with the first terminal theme declared by the plugin). To match your active color family, select the corresponding `Moth <Family>` manually in Terminal settings.
+> Tip: Clicking the "Use theme colors" link next to the app theme always applies `Moth Teal` (Orca pairs with the first terminal theme declared by the plugin). To match your active color family, select the corresponding `Moth <Family>` manually in Terminal settings.
 
 ## Project Structure
 

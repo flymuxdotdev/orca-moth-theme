@@ -1,9 +1,9 @@
 {
   "name": "moth-theme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Moth: 10 dark material color families (standard and High Contrast) for Orca, with matching terminal palettes and file/folder icons.",
+  "description": "Moth: 10 dark color families (standard and High Contrast) for Orca, with matching terminal palettes and file/folder icons.",
   "license": "MIT",
   "repository": {
     "type": "git",

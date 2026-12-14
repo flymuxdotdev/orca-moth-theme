@@ -8,15 +8,15 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FAMILIES = [
-  "patina",
-  "pewter",
-  "indigo",
-  "ink",
-  "moss",
-  "pitch",
-  "iron",
-  "plum",
-  "peat",
+  "teal",
+  "graphene",
+  "palenight",
+  "ocean",
+  "deepforest",
+  "carbon",
+  "anthracite",
+  "montana",
+  "sand",
   "clay",
 ];
 const HEX_COLOR_RE = /^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/;
