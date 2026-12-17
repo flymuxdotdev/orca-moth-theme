@@ -3,7 +3,7 @@
   "manifestVersion": 2,
   "id": "moth-theme",
   "name": "Moth",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "execution": "data",
   "description": "Moth: 10 dark color families (standard and High Contrast), each with a matching terminal palette and filled or outlined file & folder icons.",
   "author": {
@@ -15,18 +15,44 @@
   "engines": {
     "orca": ">=1.4.246"
   },
+  "cover": {
+    "path": "screenshots/cover.png",
+    "alt": "Moth for Orca showing Graphene, Teal, Deepforest, Palenight and Ocean from left to right in one TypeScript editor."
+  },
+  "screenshots": [
+    {
+      "path": "screenshots/graphene.png",
+      "alt": "Orca in Moth Graphene with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Graphene"
+    },
+    {
+      "path": "screenshots/teal.png",
+      "alt": "Orca in Moth Teal with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Teal"
+    },
+    {
+      "path": "screenshots/palenight-high-contrast.png",
+      "alt": "Orca in Moth Palenight High Contrast with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Palenight High Contrast"
+    },
+    {
+      "path": "screenshots/ocean.png",
+      "alt": "Orca in Moth Ocean with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Ocean"
+    },
+    {
+      "path": "screenshots/deepforest-high-contrast.png",
+      "alt": "Orca in Moth Deepforest High Contrast with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Deepforest High Contrast"
+    },
+    {
+      "path": "screenshots/clay.png",
+      "alt": "Orca in Moth Clay with the Bots and Projects sidebar, an example chat and a JSON block showing the theme colors.",
+      "caption": "Moth Clay"
+    }
+  ],
   "contributes": {
     "themes": [
-      {
-        "id": "moth-teal",
-        "title": "Teal",
-        "path": "themes/moth-teal.json"
-      },
-      {
-        "id": "moth-teal-high-contrast",
-        "title": "Teal High Contrast",
-        "path": "themes/moth-teal-high-contrast.json"
-      },
       {
         "id": "moth-graphene",
         "title": "Graphene",
@@ -36,6 +62,16 @@
         "id": "moth-graphene-high-contrast",
         "title": "Graphene High Contrast",
         "path": "themes/moth-graphene-high-contrast.json"
+      },
+      {
+        "id": "moth-teal",
+        "title": "Teal",
+        "path": "themes/moth-teal.json"
+      },
+      {
+        "id": "moth-teal-high-contrast",
+        "title": "Teal High Contrast",
+        "path": "themes/moth-teal-high-contrast.json"
       },
       {
         "id": "moth-palenight",
@@ -120,16 +156,6 @@
     ],
     "terminalThemes": [
       {
-        "id": "moth-teal",
-        "title": "Moth Teal",
-        "path": "terminal/moth-teal.json"
-      },
-      {
-        "id": "moth-teal-high-contrast",
-        "title": "Moth Teal High Contrast",
-        "path": "terminal/moth-teal-high-contrast.json"
-      },
-      {
         "id": "moth-graphene",
         "title": "Moth Graphene",
         "path": "terminal/moth-graphene.json"
@@ -138,6 +164,16 @@
         "id": "moth-graphene-high-contrast",
         "title": "Moth Graphene High Contrast",
         "path": "terminal/moth-graphene-high-contrast.json"
+      },
+      {
+        "id": "moth-teal",
+        "title": "Moth Teal",
+        "path": "terminal/moth-teal.json"
+      },
+      {
+        "id": "moth-teal-high-contrast",
+        "title": "Moth Teal High Contrast",
+        "path": "terminal/moth-teal-high-contrast.json"
       },
       {
         "id": "moth-palenight",
@@ -222,14 +258,14 @@
     ],
     "iconThemes": [
       {
-        "id": "moth-icons-teal",
-        "title": "Moth Teal",
-        "path": "icons/moth-icons-teal.json"
-      },
-      {
         "id": "moth-icons-graphene",
         "title": "Moth Graphene",
         "path": "icons/moth-icons-graphene.json"
+      },
+      {
+        "id": "moth-icons-teal",
+        "title": "Moth Teal",
+        "path": "icons/moth-icons-teal.json"
       },
       {
         "id": "moth-icons-palenight",
@@ -272,14 +308,14 @@
         "path": "icons/moth-icons-clay.json"
       },
       {
-        "id": "moth-icons-teal-outline",
-        "title": "Moth Teal Outline",
-        "path": "icons/moth-icons-teal-outline.json"
-      },
-      {
         "id": "moth-icons-graphene-outline",
         "title": "Moth Graphene Outline",
         "path": "icons/moth-icons-graphene-outline.json"
+      },
+      {
+        "id": "moth-icons-teal-outline",
+        "title": "Moth Teal Outline",
+        "path": "icons/moth-icons-teal-outline.json"
       },
       {
         "id": "moth-icons-palenight-outline",

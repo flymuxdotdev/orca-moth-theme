@@ -15,6 +15,7 @@ const INCLUDE = [
   "themes",
   "terminal",
   "icons",
+  "screenshots",
 ];
 
 function copyFiltered(src, dest) {

@@ -1,49 +1,57 @@
 # Moth for Orca
 
-A dark theme collection for Orca featuring 10 color families—each in standard and `High Contrast` variants—paired with matching **terminal palettes** and **file & folder icon themes** (Filled and Outline styles). Data-only plugin with no executable code.
+![Moth for Orca showing Graphene, Teal, Deepforest, Palenight and Ocean from left to right in one TypeScript editor.](screenshots/cover.png)
 
-Requires Orca **1.4.246** or later.
+Moth pairs **10 dark color families** with matching terminal palettes and file icons. Each family comes in Standard and High Contrast, with a choice of filled or outlined folders.
+
+[Download](https://github.com/flymuxdotdev/orca-moth-theme/releases) · [Install](#installation) · [Compare all 10 families](#theme-gallery)
 
 ## Installation
 
-### From a Release
+Requires **Orca 1.4.246** or later. Moth is a data-only plugin and needs no capability approval.
 
-1. Open [GitHub Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases) and download `moth.zip` from the **Assets** section of the release you want.
-2. Extract the archive and select the `moth` folder (containing `orca-plugin.json`) under **Settings → Plugins** in Orca, or install via the CLI:
+1. Download `moth.zip` from [GitHub Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases) and extract it.
+2. In **Settings → Plugins**, select the extracted `moth` folder containing `orca-plugin.json`.
 
-```sh
-orca plugin install /path/to/moth
-```
+You can also run `orca plugin install /path/to/moth` or, from a local clone, `orca plugin install .`.
 
-### From Source
+## Theme gallery
 
-Clone the repository and run `orca plugin install .` inside the project directory. If the repository is private, both downloading releases and cloning require GitHub repository access.
+Open either preview in a row to see the full Orca window. High Contrast makes the sidebar, tabs and code blocks stand out more against the main workspace.
 
-Moth is a data-only plugin, so no capability approval is required during installation.
+| Family | Tone | Standard background | Previews |
+| --- | --- | --- | --- |
+| **Graphene** | Neutral gray | `#212121` | [Standard](screenshots/graphene.png) · [High Contrast](screenshots/graphene-high-contrast.png) |
+| **Teal** | Blue-green slate | `#263238` | [Standard](screenshots/teal.png) · [High Contrast](screenshots/teal-high-contrast.png) |
+| **Palenight** | Muted indigo | `#232634` | [Standard](screenshots/palenight.png) · [High Contrast](screenshots/palenight-high-contrast.png) |
+| **Ocean** | Deep navy | `#0f111a` | [Standard](screenshots/ocean.png) · [High Contrast](screenshots/ocean-high-contrast.png) |
+| **Deepforest** | Forest green | `#111816` | [Standard](screenshots/deepforest.png) · [High Contrast](screenshots/deepforest-high-contrast.png) |
+| **Carbon** | Near-black | `#0a0a0a` | [Standard](screenshots/carbon.png) · [High Contrast](screenshots/carbon-high-contrast.png) |
+| **Anthracite** | Cool blue-black | `#151719` | [Standard](screenshots/anthracite.png) · [High Contrast](screenshots/anthracite-high-contrast.png) |
+| **Montana** | Deep purple-black | `#130f15` | [Standard](screenshots/montana.png) · [High Contrast](screenshots/montana-high-contrast.png) |
+| **Sand** | Warm brown-black | `#131210` | [Standard](screenshots/sand.png) · [High Contrast](screenshots/sand-high-contrast.png) |
+| **Clay** | Warm reddish-black | `#1b1818` | [Standard](screenshots/clay.png) · [High Contrast](screenshots/clay-high-contrast.png) |
 
-## Usage
+## Match the app, icons and terminal
 
-Open **Settings → Appearance**:
+When you install or enable Moth, Orca uses **Graphene** by default. Updating the plugin preserves your existing choices.
 
-- **App Theme**: Choose a family under the `Moth` group. Each family includes a standard variant and a `High Contrast` variant (with darker sidebars, tab bars, and code blocks for stronger visual hierarchy):
+| Setting | Selection |
+| --- | --- |
+| Appearance → App Theme | **Moth** → **Graphene** |
+| Appearance → Icon Theme | **Moth Graphene** (filled by default) or **Moth Graphene Outline** |
+| Terminal → Dark Theme | **Moth Graphene** |
 
-| Family | Base Tone | Background | Family | Base Tone | Background |
-| --- | --- | --- | --- | --- | --- |
-| `Teal` | Blue-green slate | `#263238` | `Carbon` | Near-black | `#0a0a0a` |
-| `Graphene` | Neutral gray | `#212121` | `Anthracite` | Cool blue-black | `#151719` |
-| `Palenight` | Muted indigo | `#232634` | `Montana` | Deep purple-black | `#130f15` |
-| `Ocean` | Deep navy | `#0f111a` | `Sand` | Warm brown-black | `#131210` |
-| `Deepforest` | Dark forest green | `#111816` | `Clay` | Warm reddish-black | `#1b1818` |
+For another family, replace Graphene with its name. When using High Contrast, select the matching High Contrast variant for both the app and terminal. Folder style is independent.
 
-- **Icon Theme**: Select `Moth <Family>` (filled folders) or `Moth <Family> Outline` (outlined folders).
-- **Terminal Theme**: Go to **Settings → Terminal → Dark Theme** and select `Moth <Family>` or `Moth <Family> High Contrast`.
-
-> Tip: Clicking the "Use theme colors" link next to the app theme always applies `Moth Teal` (Orca pairs with the first terminal theme declared by the plugin). To match your active color family, select the corresponding `Moth <Family>` manually in Terminal settings.
+<details>
+<summary>Development, customization and releases</summary>
 
 ## Project Structure
 
 ```text
 orca-plugin.json   Plugin manifest
+screenshots/       Plugin gallery and README previews
 themes/            20 app themes (UI + syntax highlighting), moth-<family>[-high-contrast].json
 terminal/          20 terminal ANSI palettes
 icons/             20 icon themes (moth-icons-<family>[-outline].json) + SVG assets
@@ -86,3 +94,5 @@ orca plugin install .       # Install locally
 1. Ensure the `version` field matches in both `orca-plugin.json` and `package.json`.
 2. Run `npm run check`. Once all checks pass, run `npm run pack` to generate `dist/moth.zip`.
 3. Push the release commit to GitHub, create a matching tag (for example, `v1.0.0`) in [Releases](https://github.com/flymuxdotdev/orca-moth-theme/releases), upload `dist/moth.zip`, and add release notes.
+
+</details>
