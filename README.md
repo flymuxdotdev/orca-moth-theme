@@ -21,28 +21,28 @@ Open either preview in a row to see the full Orca window. High Contrast makes th
 
 | Family | Tone | Standard background | Previews |
 | --- | --- | --- | --- |
+| **Anthracite** | Cool blue-black | `#151719` | [Standard](screenshots/anthracite.png) · [High Contrast](screenshots/anthracite-high-contrast.png) |
 | **Graphene** | Neutral gray | `#212121` | [Standard](screenshots/graphene.png) · [High Contrast](screenshots/graphene-high-contrast.png) |
 | **Teal** | Blue-green slate | `#263238` | [Standard](screenshots/teal.png) · [High Contrast](screenshots/teal-high-contrast.png) |
 | **Palenight** | Muted indigo | `#232634` | [Standard](screenshots/palenight.png) · [High Contrast](screenshots/palenight-high-contrast.png) |
 | **Ocean** | Deep navy | `#0f111a` | [Standard](screenshots/ocean.png) · [High Contrast](screenshots/ocean-high-contrast.png) |
 | **Deepforest** | Forest green | `#111816` | [Standard](screenshots/deepforest.png) · [High Contrast](screenshots/deepforest-high-contrast.png) |
 | **Carbon** | Near-black | `#0a0a0a` | [Standard](screenshots/carbon.png) · [High Contrast](screenshots/carbon-high-contrast.png) |
-| **Anthracite** | Cool blue-black | `#151719` | [Standard](screenshots/anthracite.png) · [High Contrast](screenshots/anthracite-high-contrast.png) |
 | **Montana** | Deep purple-black | `#130f15` | [Standard](screenshots/montana.png) · [High Contrast](screenshots/montana-high-contrast.png) |
 | **Sand** | Warm brown-black | `#131210` | [Standard](screenshots/sand.png) · [High Contrast](screenshots/sand-high-contrast.png) |
 | **Clay** | Warm reddish-black | `#1b1818` | [Standard](screenshots/clay.png) · [High Contrast](screenshots/clay-high-contrast.png) |
 
 ## Match the app, icons and terminal
 
-When you install or enable Moth, Orca uses **Graphene** by default. Updating the plugin preserves your existing choices.
+When you install or enable Moth, Orca uses **Anthracite** by default. Updating the plugin preserves your existing choices.
 
 | Setting | Selection |
 | --- | --- |
-| Appearance → App Theme | **Moth** → **Graphene** |
-| Appearance → Icon Theme | **Moth Graphene** (filled by default) or **Moth Graphene Outline** |
-| Terminal → Dark Theme | **Moth Graphene** |
+| Appearance → App Theme | **Moth** → **Anthracite** |
+| Appearance → Icon Theme | **Moth Anthracite** (filled by default) or **Moth Anthracite Outline** |
+| Terminal → Dark Theme | **Moth Anthracite** |
 
-For another family, replace Graphene with its name. When using High Contrast, select the matching High Contrast variant for both the app and terminal. Folder style is independent.
+For another family, replace Anthracite with its name. When using High Contrast, select the matching High Contrast variant for both the app and terminal. Folder style is independent.
 
 <details>
 <summary>Development, customization and releases</summary>

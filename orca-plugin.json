@@ -3,7 +3,7 @@
   "manifestVersion": 2,
   "id": "moth-theme",
   "name": "Moth",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "execution": "data",
   "description": "Moth: 10 dark color families (standard and High Contrast), each with a matching terminal palette and filled or outlined file & folder icons.",
   "author": {
@@ -53,6 +53,16 @@
   ],
   "contributes": {
     "themes": [
+      {
+        "id": "moth-anthracite",
+        "title": "Anthracite",
+        "path": "themes/moth-anthracite.json"
+      },
+      {
+        "id": "moth-anthracite-high-contrast",
+        "title": "Anthracite High Contrast",
+        "path": "themes/moth-anthracite-high-contrast.json"
+      },
       {
         "id": "moth-graphene",
         "title": "Graphene",
@@ -114,16 +124,6 @@
         "path": "themes/moth-carbon-high-contrast.json"
       },
       {
-        "id": "moth-anthracite",
-        "title": "Anthracite",
-        "path": "themes/moth-anthracite.json"
-      },
-      {
-        "id": "moth-anthracite-high-contrast",
-        "title": "Anthracite High Contrast",
-        "path": "themes/moth-anthracite-high-contrast.json"
-      },
-      {
         "id": "moth-montana",
         "title": "Montana",
         "path": "themes/moth-montana.json"
@@ -155,6 +155,16 @@
       }
     ],
     "terminalThemes": [
+      {
+        "id": "moth-anthracite",
+        "title": "Moth Anthracite",
+        "path": "terminal/moth-anthracite.json"
+      },
+      {
+        "id": "moth-anthracite-high-contrast",
+        "title": "Moth Anthracite High Contrast",
+        "path": "terminal/moth-anthracite-high-contrast.json"
+      },
       {
         "id": "moth-graphene",
         "title": "Moth Graphene",
@@ -216,16 +226,6 @@
         "path": "terminal/moth-carbon-high-contrast.json"
       },
       {
-        "id": "moth-anthracite",
-        "title": "Moth Anthracite",
-        "path": "terminal/moth-anthracite.json"
-      },
-      {
-        "id": "moth-anthracite-high-contrast",
-        "title": "Moth Anthracite High Contrast",
-        "path": "terminal/moth-anthracite-high-contrast.json"
-      },
-      {
         "id": "moth-montana",
         "title": "Moth Montana",
         "path": "terminal/moth-montana.json"
@@ -258,6 +258,11 @@
     ],
     "iconThemes": [
       {
+        "id": "moth-icons-anthracite",
+        "title": "Moth Anthracite",
+        "path": "icons/moth-icons-anthracite.json"
+      },
+      {
         "id": "moth-icons-graphene",
         "title": "Moth Graphene",
         "path": "icons/moth-icons-graphene.json"
@@ -288,11 +293,6 @@
         "path": "icons/moth-icons-carbon.json"
       },
       {
-        "id": "moth-icons-anthracite",
-        "title": "Moth Anthracite",
-        "path": "icons/moth-icons-anthracite.json"
-      },
-      {
         "id": "moth-icons-montana",
         "title": "Moth Montana",
         "path": "icons/moth-icons-montana.json"
@@ -306,6 +306,11 @@
         "id": "moth-icons-clay",
         "title": "Moth Clay",
         "path": "icons/moth-icons-clay.json"
+      },
+      {
+        "id": "moth-icons-anthracite-outline",
+        "title": "Moth Anthracite Outline",
+        "path": "icons/moth-icons-anthracite-outline.json"
       },
       {
         "id": "moth-icons-graphene-outline",
@@ -336,11 +341,6 @@
         "id": "moth-icons-carbon-outline",
         "title": "Moth Carbon Outline",
         "path": "icons/moth-icons-carbon-outline.json"
-      },
-      {
-        "id": "moth-icons-anthracite-outline",
-        "title": "Moth Anthracite Outline",
-        "path": "icons/moth-icons-anthracite-outline.json"
       },
       {
         "id": "moth-icons-montana-outline",

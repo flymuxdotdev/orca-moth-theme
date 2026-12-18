@@ -8,13 +8,13 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FAMILIES = [
+  "anthracite",
   "graphene",
   "teal",
   "palenight",
   "ocean",
   "deepforest",
   "carbon",
-  "anthracite",
   "montana",
   "sand",
   "clay",
